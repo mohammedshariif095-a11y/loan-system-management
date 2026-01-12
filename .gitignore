@@ -1,0 +1,9 @@
+/auth/dhc.php
+
+.envcls
+
+*.log
+
+.DS_STORE
+
+thumbs.db
